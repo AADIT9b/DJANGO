@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Form</title>
+</head>
+<body>
+    <h2> Add Book </h2>
+    <form method = "POST">
+        {% csrf_token %}
+        Title: <input type="text" name = "title"><br><br>
+        Author: <input type="text" name = "author"><br><br>
+       
+        
+
+        <button type = "submit">Submit </button>
+    </form>
+</body>
+</html>

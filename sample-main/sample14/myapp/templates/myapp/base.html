@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{% block title %}Default Title{% endblock %}</title>
+</head>
+<body>
+
+    <!-- Header -->
+    <header style="background-color: lightblue; padding: 10px;">
+        <h1>{% block header %}Default Header{% endblock %}</h1>
+    </header>
+
+    <hr>
+
+    <!-- Content -->
+    {% block content %}
+    {% endblock %}
+
+    <hr>
+
+    <!-- Footer -->
+    <footer style="background-color: lightgray; padding: 10px;">
+        <p>{% block footer %}Default Footer{% endblock %}</p>
+    </footer>
+
+</body>
+</html>

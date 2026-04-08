@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Passed Students</title>
+</head>
+<body>
+    <h2>Students Scoring Above 50</h2>
+
+    {% for student in students %}
+        <p>{{ student.name }} - {{ student.marks }}</p>
+    {% empty %}
+        <p>No students found</p>
+    {% endfor %}
+
+</body>
+</html>

@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">        
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Update Student</title>
+    </head>
+    <body>
+        <h2>Update Student</h2>
+    
+        <form method="POST">
+          {% csrf_token %}
+          {{ form.as_p }}
+    
+          <button type="submit">Update</button>
+        </form>
+        <a href="{% url 'student_list' %}">Back</a>  
+    </body>
